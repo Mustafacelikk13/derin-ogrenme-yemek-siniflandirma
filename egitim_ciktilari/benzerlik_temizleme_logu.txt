@@ -1,0 +1,269 @@
+﻿================================================================================
+BENZER RESIM AYIKLAMA - ORNEK KONSOL CIKTISI
+Veri setindeki tekrar eden / birbirinin ayni olan gorsellerin tespit ve
+temizlenme surecinden bir kesit (Hamburger, Ice_Cream, Pizza siniflari).
+================================================================================
+PS <proje_klasoru>> & python "<proje_klasoru>/benzerlik yakalama.py"
+2025-12-15 01:56:30.639641: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-12-15 01:56:36.738974: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+🔍 Model Yükleniyor (MobileNetV2)...
+2025-12-15 01:56:41.112902: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/mobilenet_v2/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_160_no_top.h5
+9406464/9406464 ━━━━━━━━━━━━━━━━━━━━ 2s 0us/step 
+
+📂 Taranan Klasör: <proje_klasoru>\Hamburger
+   Toplam 1054 resim analiz ediliyor...
+   Vektör çıkarma tamamlandı. Karşılaştırma başlıyor...
+   ⚠️ BENZERLİK TESPİTİ (%99.89)
+      Orjinal: Hamburger_0036.jpg
+      Kopya (Silinecek): Hamburger_0052.jpg
+   ⚠️ BENZERLİK TESPİTİ (%98.36)
+      Orjinal: Hamburger_0148.jpg
+      Kopya (Silinecek): Hamburger_0460.jpg
+   ⚠️ BENZERLİK TESPİTİ (%98.99)
+      Orjinal: Hamburger_0248.jpg
+      Kopya (Silinecek): Hamburger_0303.jpg
+   ⚠️ BENZERLİK TESPİTİ (%98.13)
+      Orjinal: Hamburger_0297.jpg
+      Kopya (Silinecek): Hamburger_0481.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0339.jpg
+      Kopya (Silinecek): Hamburger_0656.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0357.jpg
+      Kopya (Silinecek): Hamburger_0666.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0420.jpg
+      Kopya (Silinecek): Hamburger_1022.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0424.jpg
+      Kopya (Silinecek): Hamburger_0678.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0429.jpg
+      Kopya (Silinecek): Hamburger_0734.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0439.jpg
+      Kopya (Silinecek): Hamburger_0758.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0445.jpg
+      Kopya (Silinecek): Hamburger_0765.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0450.jpg
+      Kopya (Silinecek): Hamburger_0774.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0462.jpg
+      Kopya (Silinecek): Hamburger_0827.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0468.jpg
+      Kopya (Silinecek): Hamburger_0796.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0472.jpg
+      Kopya (Silinecek): Hamburger_0842.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0480.jpg
+      Kopya (Silinecek): Hamburger_0863.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0485.jpg
+      Kopya (Silinecek): Hamburger_0835.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0502.jpg
+      Kopya (Silinecek): Hamburger_0872.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0557.jpg
+      Kopya (Silinecek): Hamburger_0887.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0602.jpg
+      Kopya (Silinecek): Hamburger_0648.jpg
+   ⚠️ BENZERLİK TESPİTİ (%99.77)
+      Orjinal: Hamburger_0605.jpg
+      Kopya (Silinecek): Hamburger_0643.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0671.jpg
+      Kopya (Silinecek): Hamburger_0972.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Hamburger_0711.jpg
+      Kopya (Silinecek): Hamburger_1008.jpg
+   ⚠️ BENZERLİK TESPİTİ (%99.05)
+      Orjinal: Hamburger_0951.jpg
+      Kopya (Silinecek): Hamburger_0952.jpg
+
+   🗑️ Toplam 24 adet benzer resim siliniyor...
+      Silindi: Hamburger_0643.jpg
+      Silindi: Hamburger_0774.jpg
+      Silindi: Hamburger_0648.jpg
+      Silindi: Hamburger_0656.jpg
+      Silindi: Hamburger_0666.jpg
+      Silindi: Hamburger_0796.jpg
+      Silindi: Hamburger_0678.jpg
+      Silindi: Hamburger_0303.jpg
+      Silindi: Hamburger_0052.jpg
+      Silindi: Hamburger_0952.jpg
+      Silindi: Hamburger_0827.jpg
+      Silindi: Hamburger_0835.jpg
+      Silindi: Hamburger_0842.jpg
+      Silindi: Hamburger_0460.jpg
+      Silindi: Hamburger_0972.jpg
+      Silindi: Hamburger_0734.jpg
+      Silindi: Hamburger_0863.jpg
+      Silindi: Hamburger_0481.jpg
+      Silindi: Hamburger_0872.jpg
+      Silindi: Hamburger_1008.jpg
+      Silindi: Hamburger_0758.jpg
+      Silindi: Hamburger_0887.jpg
+      Silindi: Hamburger_0765.jpg
+      Silindi: Hamburger_1022.jpg
+
+📂 Taranan Klasör: <proje_klasoru>\Ice_Cream
+   Toplam 1000 resim analiz ediliyor...
+   Vektör çıkarma tamamlandı. Karşılaştırma başlıyor...
+   ⚠️ BENZERLİK TESPİTİ (%99.84)
+      Orjinal: Ice_Cream_0241.jpg
+      Kopya (Silinecek): Ice_Cream_0245.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Ice_Cream_0815.jpg
+      Kopya (Silinecek): Ice_Cream_0977.jpg
+   ⚠️ BENZERLİK TESPİTİ (%98.51)
+      Orjinal: Ice_Cream_0819.jpg
+      Kopya (Silinecek): Ice_Cream_0997.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Ice_Cream_0820.jpg
+      Kopya (Silinecek): Ice_Cream_0838.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Ice_Cream_0820.jpg
+      Kopya (Silinecek): Ice_Cream_0956.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Ice_Cream_0853.jpg
+      Kopya (Silinecek): Ice_Cream_0854.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Ice_Cream_0911.jpg
+      Kopya (Silinecek): Ice_Cream_0913.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Ice_Cream_0954.jpg
+      Kopya (Silinecek): Ice_Cream_0968.jpg
+
+   🗑️ Toplam 8 adet benzer resim siliniyor...
+      Silindi: Ice_Cream_0997.jpg
+      Silindi: Ice_Cream_0838.jpg
+      Silindi: Ice_Cream_0968.jpg
+      Silindi: Ice_Cream_0977.jpg
+      Silindi: Ice_Cream_0913.jpg
+      Silindi: Ice_Cream_0245.jpg
+      Silindi: Ice_Cream_0854.jpg
+      Silindi: Ice_Cream_0956.jpg
+
+📂 Taranan Klasör: <proje_klasoru>\Pizza
+   Toplam 1047 resim analiz ediliyor...
+   Vektör çıkarma tamamlandı. Karşılaştırma başlıyor...
+   ⚠️ BENZERLİK TESPİTİ (%99.48)
+      Orjinal: Pizza_0006.jpg
+      Kopya (Silinecek): Pizza_0764.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0057.jpg
+      Kopya (Silinecek): Pizza_0813.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0062.jpg
+      Kopya (Silinecek): Pizza_0809.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0072.jpg
+      Kopya (Silinecek): Pizza_0814.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0126.jpg
+      Kopya (Silinecek): Pizza_0719.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0135.jpg
+      Kopya (Silinecek): Pizza_0735.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0160.jpg
+      Kopya (Silinecek): Pizza_0432.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0239.jpg
+      Kopya (Silinecek): Pizza_0795.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0248.jpg
+      Kopya (Silinecek): Pizza_0268.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0279.jpg
+      Kopya (Silinecek): Pizza_0824.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0284.jpg
+      Kopya (Silinecek): Pizza_0836.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0310.jpg
+      Kopya (Silinecek): Pizza_0858.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0315.jpg
+      Kopya (Silinecek): Pizza_0889.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0347.jpg
+      Kopya (Silinecek): Pizza_0880.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0349.jpg
+      Kopya (Silinecek): Pizza_0904.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0496.jpg
+      Kopya (Silinecek): Pizza_0521.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0497.jpg
+      Kopya (Silinecek): Pizza_0523.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0541.jpg
+      Kopya (Silinecek): Pizza_0892.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0543.jpg
+      Kopya (Silinecek): Pizza_0851.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0551.jpg
+      Kopya (Silinecek): Pizza_0903.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0562.jpg
+      Kopya (Silinecek): Pizza_0871.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0565.jpg
+      Kopya (Silinecek): Pizza_0863.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0568.jpg
+      Kopya (Silinecek): Pizza_0876.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0570.jpg
+      Kopya (Silinecek): Pizza_0874.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0582.jpg
+      Kopya (Silinecek): Pizza_0893.jpg
+   ⚠️ BENZERLİK TESPİTİ (%100.00)
+      Orjinal: Pizza_0711.jpg
+      Kopya (Silinecek): Pizza_0890.jpg
+   ⚠️ BENZERLİK TESPİTİ (%99.74)
+      Orjinal: Pizza_0783.jpg
+      Kopya (Silinecek): Pizza_0808.jpg
+
+   🗑️ Toplam 27 adet benzer resim siliniyor...
+      Silindi: Pizza_0903.jpg
+      Silindi: Pizza_0904.jpg
+      Silindi: Pizza_0521.jpg
+      Silindi: Pizza_0523.jpg
+      Silindi: Pizza_0268.jpg
+      Silindi: Pizza_0795.jpg
+      Silindi: Pizza_0808.jpg
+      Silindi: Pizza_0809.jpg
+      Silindi: Pizza_0813.jpg
+      Silindi: Pizza_0814.jpg
+      Silindi: Pizza_0432.jpg
+      Silindi: Pizza_0824.jpg
+      Silindi: Pizza_0836.jpg
+      Silindi: Pizza_0719.jpg
+      Silindi: Pizza_0851.jpg
+      Silindi: Pizza_0858.jpg
+      Silindi: Pizza_0735.jpg
+      Silindi: Pizza_0863.jpg
+      Silindi: Pizza_0871.jpg
+      Silindi: Pizza_0874.jpg
+      Silindi: Pizza_0876.jpg
+      Silindi: Pizza_0880.jpg
+      Silindi: Pizza_0889.jpg
+      Silindi: Pizza_0890.jpg
+      Silindi: Pizza_0892.jpg
+      Silindi: Pizza_0893.jpg
+      Silindi: Pizza_0764.jpg
+
+✅ TEMİZLİK TAMAMLANDI!

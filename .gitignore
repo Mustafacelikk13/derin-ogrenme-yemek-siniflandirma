@@ -1,0 +1,38 @@
+# ---- Veri seti ----
+# Eğitim görselleri repoya dahil edilmez (~800 MB + telif belirsizliği).
+# Yeniden oluşturmak için: python kod/1_veri_cekme.py
+veri_setim/
+dataset/
+test/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# ---- Sanal ortamlar ----
+venv/
+.venv/
+env/
+ENV/
+
+# ---- Notebook / IDE ----
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# ---- İşletim sistemi ----
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+
+# ---- Ortam değişkenleri / gizli bilgiler ----
+.env
+*.env
+secrets.*

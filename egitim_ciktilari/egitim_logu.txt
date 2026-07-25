@@ -1,0 +1,181 @@
+﻿================================================================================
+EFFICIENTNETB0 - 10 SINIFLI EGITIM LOGU (ham konsol ciktisi)
+--------------------------------------------------------------------------------
+NOT: Log sonundaki "SINIFLANDIRMA RAPORU" bolumu hatalidir. Dogrulama seti
+shuffle=False ile yeniden yuklendigi icin son %20'lik dilim sadece alfabetik
+olarak en sondaki 2 sinifa (onion_rings, waffles) denk gelmis; diger 8 sinif
+0 ornekle raporlanmistir. Bu hata kod/4_model_egitme_EfficientNetB0.py
+dosyasinda duzeltildi. Egitim ve dogruluk degerleri (val_accuracy) DOGRUDUR.
+================================================================================
+PS <proje_klasoru>> & python "<proje_klasoru>/kod/model eğitme_EfficientNetB0.py"
+2025-12-15 04:24:47.518210: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-12-15 04:24:51.515510: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+🚀 10 Sınıflı Eğitim Başlıyor...
+📂 Veri Seti: <proje_klasoru>\veri_setim
+Found 9930 files belonging to 10 classes.
+Using 7944 files for training.
+2025-12-15 04:24:55.465173: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Found 9930 files belonging to 10 classes.
+Using 1986 files for validation.
+✅ Tespit Edilen Sınıflar (10 adet): ['Hamburger', 'Ice_Cream', 'Pizza', 'Sushi', 'baklava', 'cup_cakes', 'french_fries', 'hot_dog', 'onion_rings', 'waffles']
+
+🏗️ EfficientNetB0 Modeli Hazırlanıyor...
+
+⏳ AŞAMA 1: Sadece son katman eğitiliyor (10 Epoch)...
+Epoch 1/10
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 1s/step - accuracy: 0.6756 - loss: 1.0760      
+Epoch 1: val_loss improved from None to 0.23631, saving model to <proje_klasoru>\egitilmis_modeller\yemek_modeli_10sinif_efficientnetB0.keras
+249/249 ━━━━━━━━━━━━━━━━━━━━ 338s 1s/step - accuracy: 0.7610 - loss: 0.7965 - val_accuracy: 0.9215 - val_loss: 0.2363
+Epoch 2/10
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 831ms/step - accuracy: 0.8789 - loss: 0.3784  
+Epoch 2: val_loss did not improve from 0.23631
+249/249 ━━━━━━━━━━━━━━━━━━━━ 258s 1s/step - accuracy: 0.8795 - loss: 0.3677 - val_accuracy: 0.9265 - val_loss: 0.2385
+Epoch 3/10
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 830ms/step - accuracy: 0.9051 - loss: 0.2712  
+Epoch 3: val_loss did not improve from 0.23631
+249/249 ━━━━━━━━━━━━━━━━━━━━ 257s 1s/step - accuracy: 0.9110 - loss: 0.2587 - val_accuracy: 0.9270 - val_loss: 0.2719
+Epoch 4/10
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 821ms/step - accuracy: 0.9264 - loss: 0.2128  
+Epoch 4: val_loss did not improve from 0.23631
+249/249 ━━━━━━━━━━━━━━━━━━━━ 254s 1s/step - accuracy: 0.9296 - loss: 0.2000 - val_accuracy: 0.9320 - val_loss: 0.2686
+Epoch 5/10
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 822ms/step - accuracy: 0.9439 - loss: 0.1617  
+Epoch 5: val_loss did not improve from 0.23631
+249/249 ━━━━━━━━━━━━━━━━━━━━ 255s 1s/step - accuracy: 0.9466 - loss: 0.1544 - val_accuracy: 0.9270 - val_loss: 0.2872
+Epoch 6/10
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 827ms/step - accuracy: 0.9562 - loss: 0.1244  
+Epoch 6: val_loss did not improve from 0.23631
+249/249 ━━━━━━━━━━━━━━━━━━━━ 256s 1s/step - accuracy: 0.9547 - loss: 0.1287 - val_accuracy: 0.9310 - val_loss: 0.3021
+Epoch 7/10
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 825ms/step - accuracy: 0.9602 - loss: 0.1149  
+Epoch 7: val_loss did not improve from 0.23631
+249/249 ━━━━━━━━━━━━━━━━━━━━ 255s 1s/step - accuracy: 0.9629 - loss: 0.1076 - val_accuracy: 0.9320 - val_loss: 0.2957
+Epoch 8/10
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 820ms/step - accuracy: 0.9647 - loss: 0.1068  
+Epoch 8: val_loss did not improve from 0.23631
+249/249 ━━━━━━━━━━━━━━━━━━━━ 254s 1s/step - accuracy: 0.9634 - loss: 0.1064 - val_accuracy: 0.9240 - val_loss: 0.3320
+Epoch 9/10
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 819ms/step - accuracy: 0.9618 - loss: 0.1093  
+Epoch 9: val_loss did not improve from 0.23631
+249/249 ━━━━━━━━━━━━━━━━━━━━ 254s 1s/step - accuracy: 0.9627 - loss: 0.1076 - val_accuracy: 0.9235 - val_loss: 0.3295
+Epoch 10/10
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 819ms/step - accuracy: 0.9693 - loss: 0.0979  
+Epoch 10: val_loss did not improve from 0.23631
+249/249 ━━━━━━━━━━━━━━━━━━━━ 286s 1s/step - accuracy: 0.9679 - loss: 0.0976 - val_accuracy: 0.9295 - val_loss: 0.3157
+
+🔓 AŞAMA 2: İnce Ayar (Fine-Tuning) Başlıyor...
+Epoch 11/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9755 - loss: 0.0689      
+Epoch 11: val_loss improved from None to 0.31384, saving model to <proje_klasoru>\egitilmis_modeller\yemek_modeli_10sinif_efficientnetB0.keras
+249/249 ━━━━━━━━━━━━━━━━━━━━ 813s 3s/step - accuracy: 0.9795 - loss: 0.0591 - val_accuracy: 0.9290 - val_loss: 0.3138 - learning_rate: 1.0000e-05
+Epoch 12/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9822 - loss: 0.0512   
+Epoch 12: val_loss did not improve from 0.31384
+249/249 ━━━━━━━━━━━━━━━━━━━━ 761s 3s/step - accuracy: 0.9836 - loss: 0.0481 - val_accuracy: 0.9315 - val_loss: 0.3141 - learning_rate: 1.0000e-05
+Epoch 13/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9893 - loss: 0.0423   
+Epoch 13: val_loss improved from 0.31384 to 0.29979, saving model to <proje_klasoru>\egitilmis_modeller\yemek_modeli_10sinif_efficientnetB0.keras
+249/249 ━━━━━━━━━━━━━━━━━━━━ 752s 3s/step - accuracy: 0.9892 - loss: 0.0394 - val_accuracy: 0.9325 - val_loss: 0.2998 - learning_rate: 1.0000e-05
+Epoch 14/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9893 - loss: 0.0334   
+Epoch 14: val_loss improved from 0.29979 to 0.29962, saving model to <proje_klasoru>\egitilmis_modeller\yemek_modeli_10sinif_efficientnetB0.keras
+249/249 ━━━━━━━━━━━━━━━━━━━━ 752s 3s/step - accuracy: 0.9892 - loss: 0.0336 - val_accuracy: 0.9325 - val_loss: 0.2996 - learning_rate: 1.0000e-05
+Epoch 15/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9904 - loss: 0.0344   
+Epoch 15: val_loss improved from 0.29962 to 0.29736, saving model to <proje_klasoru>\egitilmis_modeller\yemek_modeli_10sinif_efficientnetB0.keras
+249/249 ━━━━━━━━━━━━━━━━━━━━ 752s 3s/step - accuracy: 0.9928 - loss: 0.0277 - val_accuracy: 0.9315 - val_loss: 0.2974 - learning_rate: 1.0000e-05
+Epoch 16/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9910 - loss: 0.0279   
+Epoch 16: val_loss improved from 0.29736 to 0.29106, saving model to <proje_klasoru>\egitilmis_modeller\yemek_modeli_10sinif_efficientnetB0.keras
+249/249 ━━━━━━━━━━━━━━━━━━━━ 752s 3s/step - accuracy: 0.9914 - loss: 0.0288 - val_accuracy: 0.9361 - val_loss: 0.2911 - learning_rate: 1.0000e-05
+Epoch 17/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9923 - loss: 0.0281   
+Epoch 17: val_loss did not improve from 0.29106
+249/249 ━━━━━━━━━━━━━━━━━━━━ 751s 3s/step - accuracy: 0.9922 - loss: 0.0263 - val_accuracy: 0.9391 - val_loss: 0.2939 - learning_rate: 1.0000e-05
+Epoch 18/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9904 - loss: 0.0260   
+Epoch 18: val_loss did not improve from 0.29106
+249/249 ━━━━━━━━━━━━━━━━━━━━ 750s 3s/step - accuracy: 0.9933 - loss: 0.0215 - val_accuracy: 0.9381 - val_loss: 0.2921 - learning_rate: 1.0000e-05
+Epoch 19/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9929 - loss: 0.0231   
+Epoch 19: val_loss improved from 0.29106 to 0.28631, saving model to <proje_klasoru>\egitilmis_modeller\yemek_modeli_10sinif_efficientnetB0.keras
+249/249 ━━━━━━━━━━━━━━━━━━━━ 753s 3s/step - accuracy: 0.9948 - loss: 0.0200 - val_accuracy: 0.9401 - val_loss: 0.2863 - learning_rate: 1.0000e-05
+Epoch 20/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9944 - loss: 0.0204   
+Epoch 20: val_loss improved from 0.28631 to 0.28218, saving model to <proje_klasoru>\egitilmis_modeller\yemek_modeli_10sinif_efficientnetB0.keras
+249/249 ━━━━━━━━━━━━━━━━━━━━ 752s 3s/step - accuracy: 0.9947 - loss: 0.0201 - val_accuracy: 0.9406 - val_loss: 0.2822 - learning_rate: 1.0000e-05
+Epoch 21/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9945 - loss: 0.0181   
+Epoch 21: val_loss did not improve from 0.28218
+249/249 ━━━━━━━━━━━━━━━━━━━━ 753s 3s/step - accuracy: 0.9940 - loss: 0.0188 - val_accuracy: 0.9391 - val_loss: 0.2951 - learning_rate: 1.0000e-05
+Epoch 22/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9944 - loss: 0.0206   
+Epoch 22: val_loss improved from 0.28218 to 0.28063, saving model to <proje_klasoru>\egitilmis_modeller\yemek_modeli_10sinif_efficientnetB0.keras
+249/249 ━━━━━━━━━━━━━━━━━━━━ 754s 3s/step - accuracy: 0.9941 - loss: 0.0203 - val_accuracy: 0.9396 - val_loss: 0.2806 - learning_rate: 1.0000e-05
+Epoch 23/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9940 - loss: 0.0214   
+Epoch 23: val_loss improved from 0.28063 to 0.27719, saving model to <proje_klasoru>\egitilmis_modeller\yemek_modeli_10sinif_efficientnetB0.keras
+249/249 ━━━━━━━━━━━━━━━━━━━━ 752s 3s/step - accuracy: 0.9947 - loss: 0.0184 - val_accuracy: 0.9406 - val_loss: 0.2772 - learning_rate: 1.0000e-05
+Epoch 24/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9963 - loss: 0.0142   
+Epoch 24: val_loss did not improve from 0.27719
+249/249 ━━━━━━━━━━━━━━━━━━━━ 751s 3s/step - accuracy: 0.9972 - loss: 0.0118 - val_accuracy: 0.9426 - val_loss: 0.2870 - learning_rate: 1.0000e-05
+Epoch 25/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9965 - loss: 0.0131       
+Epoch 25: val_loss did not improve from 0.27719
+249/249 ━━━━━━━━━━━━━━━━━━━━ 752s 3s/step - accuracy: 0.9963 - loss: 0.0134 - val_accuracy: 0.9406 - val_loss: 0.2788 - learning_rate: 1.0000e-05
+Epoch 26/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9948 - loss: 0.0182   
+Epoch 26: val_loss did not improve from 0.27719
+
+Epoch 26: ReduceLROnPlateau reducing learning rate to 1.9999999494757505e-06.
+249/249 ━━━━━━━━━━━━━━━━━━━━ 753s 3s/step - accuracy: 0.9960 - loss: 0.0144 - val_accuracy: 0.9401 - val_loss: 0.2848 - learning_rate: 1.0000e-05
+Epoch 27/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9968 - loss: 0.0116   
+Epoch 27: val_loss did not improve from 0.27719
+249/249 ━━━━━━━━━━━━━━━━━━━━ 753s 3s/step - accuracy: 0.9971 - loss: 0.0112 - val_accuracy: 0.9386 - val_loss: 0.2804 - learning_rate: 2.0000e-06
+Epoch 28/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9959 - loss: 0.0125   
+Epoch 28: val_loss did not improve from 0.27719
+249/249 ━━━━━━━━━━━━━━━━━━━━ 753s 3s/step - accuracy: 0.9974 - loss: 0.0103 - val_accuracy: 0.9396 - val_loss: 0.2829 - learning_rate: 2.0000e-06
+Epoch 29/40
+249/249 ━━━━━━━━━━━━━━━━━━━━ 0s 3s/step - accuracy: 0.9982 - loss: 0.0087
+Epoch 29: val_loss did not improve from 0.27719
+
+Epoch 29: ReduceLROnPlateau reducing learning rate to 3.999999989900971e-07.
+249/249 ━━━━━━━━━━━━━━━━━━━━ 752s 3s/step - accuracy: 0.9974 - loss: 0.0099 - val_accuracy: 0.9401 - val_loss: 0.2808 - learning_rate: 2.0000e-06
+Epoch 29: early stopping
+Restoring model weights from the end of the best epoch: 23.
+
+📊 Rapor Oluşturuluyor... (Lütfen Bekleyiniz)
+Found 9930 files belonging to 10 classes.
+Using 1986 files for validation.
+63/63 ━━━━━━━━━━━━━━━━━━━━ 61s 915ms/step
+2025-12-15 12:24:41.386928: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+
+--- SINIFLANDIRMA RAPORU ---
+<python>\lib\site-packages\sklearn\metrics\_classification.py:1731: UndefinedMetricWarning: Recall is ill-definey:1731: UndefinedMetricWarning: Recall is ill-defined and being set to 0.0 in labels with no true samples. Use `zero_division` parameter to control this behay:1731: UndefinedMetricWarning: Recall is ill-defined and being set to 0.0 in labels with no true samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+<python>\lib\site-packages\sklearn\metrics\_classification.py:1731: UndefinedMetricWarning: Recall is ill-defined and being set to 0.0 in labels with no true samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+              precision    recall  f1-score   support
+
+   Hamburger       0.00      0.00      0.00         0
+   Ice_Cream       0.00      0.00      0.00         0
+       Pizza       0.00      0.00      0.00         0
+       Sushi       0.00      0.00      0.00         0
+     baklava       0.00      0.00      0.00         0
+   cup_cakes       0.00      0.00      0.00         0
+french_fries       0.00      0.00      0.00         0
+     hot_dog       0.00      0.00      0.00         0
+ onion_rings       0.99      0.97      0.98       987
+     waffles       1.00      0.92      0.96       999
+
+    accuracy                           0.95      1986
+   macro avg       0.20      0.19      0.19      1986
+weighted avg       1.00      0.95      0.97      1986
+
+
+✅ EĞİTİM BAŞARIYLA TAMAMLANDI!
+💾 Model kaydedildi: <proje_klasoru>\egitilmis_modeller\yemek_modeli_10sinif_efficientnetB0.keras

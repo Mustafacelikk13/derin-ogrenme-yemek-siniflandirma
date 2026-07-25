@@ -1,0 +1,20 @@
+# Python 3.10 ile geliştirildi ve test edildi.
+# Kurulum:  pip install -r requirements.txt
+
+# --- Derin öğrenme ---
+tensorflow>=2.16,<2.20
+
+# --- Bilimsel hesaplama & metrikler ---
+numpy>=1.24
+scikit-learn>=1.3
+matplotlib>=3.7
+
+# --- Görüntü işleme ---
+Pillow>=10.0
+ImageHash>=4.3          # 3_benzerlik_yakalama.py (pHash ile kopya ayıklama)
+
+# --- Masaüstü arayüz ---
+customtkinter>=5.2       # 6_arayuz.py
+
+# --- Veri toplama (opsiyonel) ---
+bing-image-downloader>=1.1   # 1_veri_cekme.py
